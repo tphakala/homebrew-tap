@@ -5,27 +5,27 @@
 class BirdnetGoRemoteMic < Formula
   desc "Remote microphone appliance for BirdNET-Go (ALSA capture served over RTSP)"
   homepage "https://github.com/tphakala/birdnet-go-remote-mic"
-  version "0.4.0"
+  version "0.5.0"
   license "Apache-2.0"
   depends_on :linux
 
   if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.4.0/birdnet-go-remote-mic_0.4.0_linux_amd64.tar.gz"
-    sha256 "2dedadfc2e8022ac4deb67d6b0f033e3fc5e86b33010acac4471f7d1d48c69d3"
+    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.5.0/birdnet-go-remote-mic_0.5.0_linux_amd64.tar.gz"
+    sha256 "cae77a810d410e8dc35dc538e45898266bdfc0ad9c414c63b3e103215384a0f5"
     define_method(:install) do
       bin.install "remote-mic"
     end
   end
   if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.4.0/birdnet-go-remote-mic_0.4.0_linux_armv6.tar.gz"
-    sha256 "03b646fe80bc383432ec30963dd685035744bd05d1f29ff42e5272c8030e0b52"
+    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.5.0/birdnet-go-remote-mic_0.5.0_linux_armv6.tar.gz"
+    sha256 "cf031ddd640114da554a98d63af08f68908cd14dd8eadcd61b81bffc67690fda"
     define_method(:install) do
       bin.install "remote-mic"
     end
   end
   if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.4.0/birdnet-go-remote-mic_0.4.0_linux_arm64.tar.gz"
-    sha256 "300c3156327353adbacf52b37688555b20de23baa6e9fe87d9105c030a16e487"
+    url "https://github.com/tphakala/birdnet-go-remote-mic/releases/download/v0.5.0/birdnet-go-remote-mic_0.5.0_linux_arm64.tar.gz"
+    sha256 "86f5370ed82e85b069c2fe41aad36e3eb251e0be75b18025b1afebfe331af3ba"
     define_method(:install) do
       bin.install "remote-mic"
     end
