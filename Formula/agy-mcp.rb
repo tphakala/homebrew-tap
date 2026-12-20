@@ -5,21 +5,21 @@
 class AgyMcp < Formula
   desc "Model Context Protocol (MCP) server for Google Antigravity CLI (agy)"
   homepage "https://github.com/tphakala/agy-mcp"
-  version "2.13.0"
+  version "2.14.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tphakala/agy-mcp/releases/download/v2.13.0/agy-mcp_2.13.0_darwin_amd64.tar.gz"
-      sha256 "1a904b5134822078ae9ee17e64749abfc0304e8c85d30becc7e2a615754e089e"
+      url "https://github.com/tphakala/agy-mcp/releases/download/v2.14.0/agy-mcp_2.14.0_darwin_amd64.tar.gz"
+      sha256 "c5b27fe2623139317a263ddd9a0e74fdbee043fb2182f01f6e44cebf4626c899"
 
       define_method(:install) do
         bin.install "agy-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tphakala/agy-mcp/releases/download/v2.13.0/agy-mcp_2.13.0_darwin_arm64.tar.gz"
-      sha256 "ba9c3dccba7a337e0431b10c6f09c9117be04a3d399a8bde84e71d08139495bc"
+      url "https://github.com/tphakala/agy-mcp/releases/download/v2.14.0/agy-mcp_2.14.0_darwin_arm64.tar.gz"
+      sha256 "612d2713fde9be750bdf581febc0b6292c058724e31d73995ba14f610a3802ae"
 
       define_method(:install) do
         bin.install "agy-mcp"
@@ -29,15 +29,15 @@ class AgyMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tphakala/agy-mcp/releases/download/v2.13.0/agy-mcp_2.13.0_linux_amd64.tar.gz"
-      sha256 "4e9e1e08c38c5135840a8d7df7a7f317f2a0c41c47339e9f83ddaa9c0b945b21"
+      url "https://github.com/tphakala/agy-mcp/releases/download/v2.14.0/agy-mcp_2.14.0_linux_amd64.tar.gz"
+      sha256 "dde894ed5a6a9f364dc359596a095dad4c450f54aa023b5af9440c5031ea037e"
       define_method(:install) do
         bin.install "agy-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tphakala/agy-mcp/releases/download/v2.13.0/agy-mcp_2.13.0_linux_arm64.tar.gz"
-      sha256 "86cc3ff7d3a23f25240ea27258a63e28d7103f1ec2c3f5cdf0ee09ceb48f0009"
+      url "https://github.com/tphakala/agy-mcp/releases/download/v2.14.0/agy-mcp_2.14.0_linux_arm64.tar.gz"
+      sha256 "75f8c49d8c3e2f292d15efa326816db8a0d4d258289a3e6b7f70304ac47436d8"
       define_method(:install) do
         bin.install "agy-mcp"
       end
